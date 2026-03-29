@@ -1,0 +1,32 @@
+{
+  "project": "AI Visual Recipe Finder Vue",
+  "progress": 100,
+  "priorities": [
+    { "id": "P0", "item": "Upload anh va goi y mon an AI", "status": "done" },
+    { "id": "P0", "item": "CRUD recipe", "status": "done" },
+    { "id": "P1", "item": "Generate recipe image", "status": "done" },
+    { "id": "P2", "item": "Tu dong kiem thu", "status": "pending" }
+  ],
+  "sprints": [
+    {
+      "name": "Sprint 1",
+      "tasks": ["Khoi tao Vue", "Router", "Layout"],
+      "status": "Done"
+    },
+    {
+      "name": "Sprint 2",
+      "tasks": ["Upload + AI flow", "Components list/card"],
+      "status": "Done"
+    },
+    {
+      "name": "Sprint 3",
+      "tasks": ["CRUD manager", "Detail page", "Docs TIeng Viet"],
+      "status": "Done"
+    }
+  ],
+  "risks": [
+    "AI response schema co the thay doi",
+    "Timeout khi upload anh lon",
+    "No auth khi deploy public"
+  ]
+}

@@ -1,0 +1,6 @@
+- models/gemini-2.5-flash-image (Matched by Name)
+- models/gemini-3-pro-image-preview (Matched by Name)
+- models/gemini-3.1-flash-image-preview (Matched by Name)
+- models/imagen-4.0-fast-generate-001 (Matched by Name)
+- models/imagen-4.0-generate-001 (Matched by Name)
+- models/imagen-4.0-ultra-generate-001 (Matched by Name)
